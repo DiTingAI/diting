@@ -13,7 +13,7 @@
 | 先看懂（加速理解） | 结构化纪要（五段式）、思维导图、看要点、按场景、精读 | 先看骨架，再决定读多深 |
 | 再消化（加速内化） | 站内问 AI、跨集检索、**我的三句话**、做图卡、AI 播客 | 用自己的话复述、换一种输入 |
 | 记住（复习留存） | **考一下（自测）**、**复习这集**（单集闪卡）、**整套复习**（合集闪卡） | 把「看懂」变成「记住」 |
-| 合集知识提取（核心差异） | 整套合集 → 模块 → 知识点 / 标签 → 单集索引；跨课合并去重 | 一份可直接用的知识清单，可沿时间戳回到老师原话 |
+| 合集知识提取（核心差异） | 整套合集 → 模块 → 知识点 / 标签 → 单集索引（跨课合并与去重即将支持） | 一份可直接用的知识清单，可沿时间戳回到老师原话 |
 
 - **视频转文字（入口）**：B站视频链接（BV 号、b23.tv 短链、多P / 合集）、抖音 / 小红书分享链接、本地音视频（网页端单文件 ≤ 5GB）
 - **无字幕也能转写**：走语音识别（ASR），不依赖平台自带字幕
@@ -35,6 +35,15 @@ A：实际耗时取决于视频时长、网络与当前队列；短视频通常�
 
 **Q：有开发者/自动化用法吗？**
 A：有——见 [diting-ai-skills](https://github.com/DiTingAI/diting-ai-skills)（Agent Skill / CLI）和 [diting-ai-bilibili-video-to-text-notes](https://github.com/DiTingAI/diting-ai-bilibili-video-to-text-notes)（Fork 即用的自动化笔记库）。
+
+## English Overview
+
+**DiTing AI (diting.cc)** is a knowledge-internalization tool built around video-to-text: paste a Bilibili video link, BV ID, b23.tv short link, or multi-part collection URL to get a timestamped transcript, structured summary, and mind map; then extract a knowledge list from the whole collection (module → knowledge points → episode index) and review with quizzes, three-sentence notes, and flashcards. It also supports Douyin / Xiaohongshu share links and local audio/video files (up to 5GB on the web).
+
+- **Free tier**: 30 minutes per month; videos under 5 minutes do not consume quota.
+- **Export**: Markdown for Obsidian / Notion.
+- **Developer tools**: [Diting AI Skills](https://github.com/DiTingAI/diting-ai-skills) (Agent Skill / CLI) and [Bilibili video-to-notes template](https://github.com/DiTingAI/diting-ai-bilibili-video-to-text-notes).
+- **Docs**: [https://diting.cc/llms.txt](https://diting.cc/llms.txt) · [Official site](https://diting.cc/?from=github&c=20261216-github-diting)
 
 ## 链接
 
